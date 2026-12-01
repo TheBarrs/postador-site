@@ -3,21 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Postador</title>
+<title>Postador — publicação agendada no YouTube Shorts, Instagram e TikTok</title>
 <style>
   body{margin:0;font:17px/1.6 system-ui,"Segoe UI",sans-serif;background:#f6f5f2;color:#1d1d1f}
-  main{max-width:720px;margin:0 auto;padding:48px 22px}
-  h1{font-size:30px;margin:0 0 8px} a{color:#3b4cca}
-  .mut{color:#6b6b70}
+  main{max-width:760px;margin:0 auto;padding:48px 22px}
+  h1{font-size:32px;margin:0 0 6px} h2{font-size:20px;margin-top:30px} a{color:#3b4cca}
+  .mut{color:#6b6b70} .yt{display:inline-block;background:#ff0000;color:#fff;font-weight:700;padding:2px 10px;border-radius:6px}
+  nav{margin-top:28px;padding-top:16px;border-top:1px solid #ddd}
 </style>
 </head>
 <body>
 <main>
   <h1>Postador</h1>
-  <p class="mut">Ferramenta pessoal de agendamento de vídeos curtos</p>
-  <p>O Postador é um programa que roda no computador do próprio criador de conteúdo. Ele agenda e publica os vídeos curtos e verticais do criador nos canais dele no YouTube (Shorts), no Instagram (Reels) e no TikTok, usando as APIs oficiais de cada plataforma.</p>
-  <p>Não é um serviço aberto ao público. Cada pessoa usa com as próprias contas, e os vídeos, tokens e dados ficam somente no computador dessa pessoa.</p>
-  <p><a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a></p>
+  <p class="mut">Ferramenta pessoal de agendamento de vídeos curtos · Personal short-video scheduler</p>
+
+  <p>O Postador é um programa que roda no computador do próprio criador de conteúdo. Ele agenda e publica os vídeos curtos e verticais do criador nas contas dele no <span class="yt">YouTube</span> (Shorts), no Instagram (Reels) e no TikTok, usando as APIs oficiais de cada plataforma.</p>
+
+  <h2>Uso do YouTube</h2>
+  <p>O Postador usa os <b>YouTube API Services</b> (YouTube Data API v3) apenas para:</p>
+  <ul>
+    <li>enviar (<code>videos.insert</code>) os vídeos do próprio usuário para o canal dele, no horário que ele escolher, com título, descrição, tags e o aviso de conteúdo alterado/sintético;</li>
+    <li>ler o nome do canal conectado (<code>channels.list</code>, <code>mine=true</code>).</li>
+  </ul>
+  <p>Ao usar o envio ao YouTube, o usuário concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e com a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+  <h2>Privacidade</h2>
+  <p>Não é um serviço aberto ao público. Cada pessoa usa com as próprias contas, e os vídeos, tokens e dados ficam somente no computador dessa pessoa. Nada é enviado ao desenvolvedor nem a terceiros.</p>
+
+  <nav><a href="privacidade.html"><b>Política de Privacidade</b></a> · <a href="termos.html"><b>Termos de Uso</b></a></nav>
 </main>
 </body>
 </html>
