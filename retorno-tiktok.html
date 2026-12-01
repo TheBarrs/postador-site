@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<title>Postador — voltando…</title>
+</head>
+<body style="font:16px system-ui,sans-serif;padding:40px">
+<p>Voltando para o Postador no seu computador…</p>
+<p>Se nada acontecer, verifique se o Postador está aberto (http://127.0.0.1:8790).</p>
+<script>
+  // O login da Meta só aceita endereço HTTPS; esta página apenas repassa o resultado para o Postador no próprio PC.
+  location.replace("http://127.0.0.1:8790/callback/tiktok/" + location.search);
+</script>
+</body>
+</html>
